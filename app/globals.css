@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --color-bg: #080b14;
+  --color-surface: #0f1320;
+  --color-surface-2: #161b2e;
+  --color-accent: #ef4444;
+  --color-accent-light: #f87171;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+  overflow-x: hidden;
+  background: #080b14;
+  color: #f1f5f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Hide scrollbar globally */
+::-webkit-scrollbar { display: none; }
+* { scrollbar-width: none; -ms-overflow-style: none; }
+
+/* Pulse animation for status dots */
+@keyframes spicy-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.4); }
+}
+
+/* Safe area bottom */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spicy",
+  "name": "Spicy",
+  "description": "Kartičana igra blefiranja za 2–6 igrača. Igraj karte licem nadole, objavi broj i začin — istinito ili lažno.",
+  "shortDescription": "Blafiraj i izazivaj!",
+  "icon": "🌶️",
+  "accentColor": "#ef4444",
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "avgDuration": "20-40 min",
+  "mode": "local",
+  "tags": ["blef", "izazov", "karte"]
+}
